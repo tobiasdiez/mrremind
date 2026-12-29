@@ -18,7 +18,7 @@ toolCheckIeaDataConsistency <- function(scenarios) {
   # we currently exclude 2020 because of deliberate manual corrections in calcFeDemandIndustry that
   # introduce inconsistencies to IEA Energy Balances
 
-  fedemInd <- calcOutput("FeDemandIndustry", scenarios = scenarios, signif = 4, file = "f_fedemandInd.cs3r")
+  fedemInd <- calcOutput("FeDemandIndustry", scenarios = scenarios)
 
   # mapping of industry FE demand items to IEA items in REMIND terminology
   industryMapping <- data.frame(
